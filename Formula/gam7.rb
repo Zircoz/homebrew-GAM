@@ -1,23 +1,23 @@
 class Gam7 < Formula
   desc "Command line management for Google Workspace"
   homepage "https://github.com/GAM-team/GAM"
-  version "7.55.00"
+  version "7.56.00"
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/GAM-team/GAM/releases/download/v7.55.00/gam-7.55.00-macos27.0-arm64.tar.xz"
-      sha256 "4fec0331972d9adfcda5467a24c5ab3d87214b0cca105bc1bff158b84baa2ef3"
+      url "https://github.com/GAM-team/GAM/releases/download/v7.56.00/gam-7.56.00-macos27.0-arm64.tar.xz"
+      sha256 "a2ec1e74509fe50fe2a0432a6787e5eb9ded141d6d27b889d24648a53c8d0d39"
     else
-      url "https://github.com/GAM-team/GAM/releases/download/v7.55.00/gam-7.55.00-macos26.6-x86_64.tar.xz"
-      sha256 "6e3de21e847fc1fdec6a42f39a3ee78b172fed7a14bc08bc6a4821275c65ceec"
+      url "https://github.com/GAM-team/GAM/releases/download/v7.56.00/gam-7.56.00-macos26.6-x86_64.tar.xz"
+      sha256 "dece82609c03325e5387eab4420bb8270e2cddca833b206896609b0b381a5769"
     end
   elsif OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/GAM-team/GAM/releases/download/v7.55.00/gam-7.55.00-linux-arm64-legacy.tar.xz"
-      sha256 "e1f193b91be3873378e24ae16674679141ab7284ae8997ef2479c7089f8f626d"
+      url "https://github.com/GAM-team/GAM/releases/download/v7.56.00/gam-7.56.00-linux-arm64-legacy.tar.xz"
+      sha256 "a6f65b156f4b098b320223b8065e282b9366f5d8a5a80765f808a6daba2a822c"
     else
-      url "https://github.com/GAM-team/GAM/releases/download/v7.55.00/gam-7.55.00-linux-x86_64-legacy.tar.xz"
-      sha256 "79d4edae121dd513dc03ad6d9b5944e1c31f3e1b400c94fc7ac4629a24ac460b"
+      url "https://github.com/GAM-team/GAM/releases/download/v7.56.00/gam-7.56.00-linux-x86_64-legacy.tar.xz"
+      sha256 "98d5014e0ea1068a3a7013d943cceeb1ca13b577b5ff1238260fc782f5ef887f"
     end
   end
 
